@@ -1,0 +1,22 @@
+.lvls{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.lvls a{padding:6px 14px;border:2px solid #ddd3ec;border-radius:10px;text-decoration:none;font-weight:800;color:inherit}
+.lvls a[aria-current]{background:#5b2d8e;border-color:#5b2d8e;color:#fff}
+.req{list-style:none;padding:0;margin:8px 0}.req li{padding:6px 0;font-weight:700}.req .done{color:#1f9d55}.req .todo{color:#d64545}
+.sc{width:100%;border-collapse:collapse;font-size:15px}.sc td{padding:5px 0;border-bottom:1px solid #ddd3ec}.sc td:last-child{text-align:right}
+#cv{display:block;width:100%;height:auto;margin:14px 0;border-radius:6px;box-shadow:0 6px 24px rgba(42,31,61,.18)}
+.cv-ok{color:#1f9d55;font-weight:800;font-size:20px}.cv-no{color:#d64545;font-weight:800}.cv-note{font-size:14px;opacity:.75}
+@media (prefers-color-scheme:dark){.lvls a,.sc td{border-color:#43345a}}
+/* ===== Redesign: certificate page (the certificate drawing itself is unchanged) ===== */
+main.pg:has(#lvls)>h1{text-align:center}
+#lvls.lvls{justify-content:center;margin-bottom:24px}
+#lvls.lvls a{min-width:52px;min-height:44px;display:flex;align-items:center;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:999px}
+#lvls.lvls a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+#box .pf{max-width:none;width:100%;box-sizing:border-box;padding:clamp(18px,4vw,32px);margin:0 0 24px;border-radius:16px}
+#box h2{margin-top:0}
+#box .req{display:grid;gap:10px;margin:20px 0}
+#box .req li{padding:14px 16px;border-radius:10px;border:1px solid var(--line);color:var(--ink)}
+#box .req li.done{background:#d1fae5;border-color:#15803d;color:#065f46}
+#box .req li.todo{border-left:5px solid #ba1a1a}
+#box .sc{margin:8px 0 16px}
+#box .sc td{padding:12px 4px;border-color:var(--line)}
+#box .pf-go{min-height:48px}
+@media (max-width:480px){#box .sc td{display:block;text-align:left}#box .sc td:last-child{text-align:left;padding-top:0}#box .sc td:first-child{border:0;font-weight:700;padding-bottom:4px}}
